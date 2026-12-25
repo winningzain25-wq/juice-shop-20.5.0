@@ -1,0 +1,11 @@
+node_modules/
+logs/
+uploads/
+*.sqlite*
+*.db
+*.key
+*.pem
+encryptionkeys/
+.env*
+.vercel/
+*.log
